@@ -1,0 +1,11 @@
+"use strict";
+let message1 = "hello";
+//message1 = 2;
+message1 = "bye";
+console.log(message1);
+let age1 = 20;
+console.log(age1);
+let isActive = false;
+let numberArry = [1, 2, 3];
+let data = "this could be anything";
+data = 42;
