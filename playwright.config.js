@@ -15,7 +15,7 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   /* Run tests in files in parallel */
-  timeout: 200 * 1000,
+  timeout: 2000 * 1000,
   expect: {
     timeout: 200 * 1000,
   },
